@@ -13,7 +13,7 @@
 
 One preset is rarely enough when the light is actually difficult, so Stage Fix works in steps. You don't need every folder on every photo. Treat it like a checklist: fix only what the frame needs, then stop.
 
-1. **Correct.** Fix white balance, colour casts and ugly mixed light first. Get the file to neutral before you do anything creative.
+1. **Correct.** Fix white balance, colour casts and mixed light first. Get the file to neutral before you do anything creative.
 2. **Stabilize.** Recover highlights, control noise and bring the file back into shape. Fix the technical problems before you add style.
 3. **Finish.** Add the final look once the image is technically under control: your own style, or one of the included finishing presets.
 
